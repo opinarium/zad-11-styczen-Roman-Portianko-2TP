@@ -1,0 +1,52 @@
+body,html {
+    
+    font-family: Verdana;
+    text-align: center;
+    padding: 0 3%;
+}
+
+header {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    background-color: rgb(253, 250, 170);
+    color: rgb(91, 187, 119);
+    text-shadow: 5px 5px 10px black;
+    height: 10%;
+    padding: 10px;
+    width: 100%;
+}
+
+.leftside {
+    width: 79%;
+    height: 600px;
+    float: left;
+    background-color: rgb(255, 166, 166);
+    margin: 15px 0;
+    box-shadow: 5px 6px 10px black;
+}
+
+.rightside {
+    float: right;
+    background: linear-gradient(rgb(253, 250, 170), rgb(91, 187, 119));
+    height: 630px;
+    width: 20%;
+}
+
+table {
+    width: 80%;
+    margin: auto;
+}
+
+th {
+    background-color: rgb(91, 187, 119);
+}
+
+.yellow {
+    background-color: rgb(253, 250, 170);
+}
+
+tr,th,td {
+    font-size: 16px;
+    height: 40px;
+}
